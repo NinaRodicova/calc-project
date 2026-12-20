@@ -1,0 +1,2 @@
+tar.gz: calc-project name=@name@-@version@
+spec: .gear/calc-project.spec

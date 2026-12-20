@@ -1,0 +1,34 @@
+/**
+ * @mainpage calc-project
+ *
+ * @section intro Introduction
+ *
+ * @c calc-project is a small C library and an interactive shell for
+ * evaluating integer expressions. Expressions consist of non-negative
+ * integers, @c '+' and @c '-' operators, and may contain spaces.
+ *
+ * @section example Example
+ *
+ * @code
+ * $ ./shell
+ * > 1 + 2 - 3
+ * 0
+ * > 10 - 4
+ * 6
+ * @endcode
+ *
+ * @section api Public API
+ *
+ * The public entry point is execute() declared in calc.h. It parses
+ * a string and returns the result, or -1 with an error message in
+ * @p buf_err.
+ *
+ * @section build Building
+ *
+ * @code
+ * autoreconf -i
+ * ./configure
+ * make
+ * make doxygen-doc
+ * @endcode
+ */
